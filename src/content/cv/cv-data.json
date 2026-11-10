@@ -7,7 +7,7 @@
     "location": "Mexico City, Mexico",
     "linkedin": "https://linkedin.com/in/luceroriosg",
     "github": "https://github.com/GerardoLucero",
-    "summary": "Solutions Architect with 7+ years connecting engineering teams to business outcomes across fintech and retail. Founded and led the Architecture Squad at Círculo de Crédito, governing technical standards across 7+ engineering teams through a 5-level maturity model, a technology catalog, and hands-on coaching — translating architectural trade-offs into decisions stakeholders could act on. Built production systems in fintech at real scale: an event-driven origination platform processing 400K monthly credit applications, a payments circuit handling 200M transactions (1B+ MXN in a single quarter), and a batch pipeline scoring 1M employment records in under 3 minutes for ML workloads. That same technical depth extends into platform architecture (Kafka, Kubernetes, Internal Developer Platforms) and security engineering (SAST/DAST, policy-as-code) — credibility built hands-on, including a self-hosted 6-node Kubernetes platform run as a live production testbed and a suite of open-source AI agent systems built on top of it. Seeking Solutions Architect / Pre-Sales Architect roles in fintech and data, where technical fluency and translating it into customer-facing business value both matter."
+    "summary": "Solutions Architect with 7+ years connecting engineering teams to business outcomes across fintech and retail. Founded and led the Architecture Squad at Círculo de Crédito, governing technical standards across 7+ engineering teams through a 5-level maturity model, a technology catalog, and hands-on coaching — translating architectural trade-offs into decisions stakeholders could act on. Architected the cloud-native microservices platform, observability practice and secure hybrid connectivity for a regulated credit bureau, foundations of Mexico's credit information infrastructure that kept running, and proved more stable, after the company's acquisition by an international bureau. Built production systems in fintech at real scale: an event-driven origination platform processing 400K monthly credit applications, a payments circuit handling 200M transactions (1B+ MXN in a single quarter), and a batch pipeline scoring 1M employment records in under 3 minutes for ML workloads. That same technical depth extends into platform architecture (Kafka, Kubernetes, Internal Developer Platforms) and security engineering (SAST/DAST, policy-as-code) — credibility built hands-on, including a self-hosted 6-node Kubernetes platform run as a live production testbed and a suite of open-source AI agent systems built on top of it. Seeking Solutions Architect / Pre-Sales Architect roles in fintech and data, where technical fluency and translating it into customer-facing business value both matter."
   },
   "experience": [
     {
@@ -33,16 +33,21 @@
       "startYear": 2024,
       "location": "Mexico City, Mexico",
       "type": "Full-time",
-      "description": "Founded and led the Architecture Squad — a cross-functional governance body that defined architecture standards, maturity frameworks, and reference architectures adopted across 7+ engineering teams. Designed cloud-native solutions on AWS (CodePipeline, CodeBuild, ECS, Lambda, Glue) and built an Internal Developer Platform (IDP) on Kubernetes enabling self-service infrastructure. Drove organizational alignment through ADRs, C4 documentation, and a 5-level maturity model covering architecture, security, infrastructure automation, and observability.",
+      "description": "Founded and led the Architecture Squad — a cross-functional governance body that defined architecture standards, maturity frameworks, and reference architectures adopted across 7+ engineering teams. Designed cloud-native solutions on AWS (CodePipeline, CodeBuild, ECS, Lambda, Glue) and built an Internal Developer Platform (IDP) on Kubernetes enabling self-service infrastructure. Drove organizational alignment through ADRs, C4 documentation, and a 5-level maturity model covering architecture, security, infrastructure automation, and observability. Led the cloud-native modernization (Kubernetes microservices, observability, secure hybrid connectivity) that continued and was adopted as the reference path after the company's acquisition by an international credit bureau.",
       "highlights": [
         "Founded Architecture Squad — governance model with maturity matrix (5 levels × 8 dimensions) and technology catalog adopted by 7+ teams",
         "Reference architectures (DDD, EDA, hexagonal) and ADR/C4 documentation standards rolled out organization-wide",
         "Internal Developer Platform (IDP) on Kubernetes — golden paths, multi-stack self-service deployments, AWS CodePipeline + CodeBuild pipelines",
         "Batch system processing 1M employment history records in under 3 minutes — AWS Glue Jobs + RDS + Feature Store integration for ML workloads",
-        "Karpenter dynamic node scaling, centralized authentication layer, and Dynatrace observability with SLO/SLI definition",
+        "Designed the cloud-native microservices platform on Kubernetes serving high-volume production workloads, with legacy components progressively migrated and operating without incidents",
+      "Established the observability practice (SLO/SLI, centralized monitoring) that made the platform more monitored, more stable and more scalable than the systems it replaced",
+      "Architected secure hybrid connectivity between cloud and on-premises environments, improving stability and latency across the whole estate",
+      "Built provider-agnostic by design, keeping the platform portable for future cloud migrations",
+      "Modernization initiative continued and adopted as the reference path after the company's acquisition by an international credit bureau",
+      "Karpenter dynamic node scaling, centralized authentication layer, and Dynatrace observability with SLO/SLI definition",
         "OpenShift transition strategy and coached 7+ engineering teams on architecture practices and cloud-native delivery"
       ],
-      "tags": ["AWS", "CodePipeline", "CodeBuild", "Kubernetes", "IDP", "Architecture Governance", "Karpenter", "Jenkins", "OpenShift", "AWS Glue", "Feature Store", "Dynatrace", "SLO/SLI", "ADR", "C4", "DDD", "EDA"]
+      "tags": ["AWS", "CodePipeline", "CodeBuild", "Kubernetes", "IDP", "Architecture Governance", "Karpenter", "Jenkins", "OpenShift", "AWS Glue", "Feature Store", "Dynatrace", "SLO/SLI", "Microservices", "Observability", "Hybrid Networking", "ADR", "C4", "DDD", "EDA"]
     },
     {
       "title": "Solutions Architect / Tech Lead Product",
